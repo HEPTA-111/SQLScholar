@@ -1,0 +1,6 @@
+# Ignore the progress file so your personal scores aren't uploaded
+progress.csv
+
+# Ignore Python cache folders
+__pycache__/
+*.pyc
